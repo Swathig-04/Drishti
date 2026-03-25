@@ -1,0 +1,10 @@
+
+ laptop
+ pen
+ eraser
+ clock
+ chair
+ whiteboard
+ shoes
+ book
+ bottle
