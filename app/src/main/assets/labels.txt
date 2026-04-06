@@ -1,0 +1,10 @@
+scissors
+waterbottle
+laptop
+keyboard
+identitycard
+stapler
+sharpener
+pen
+mouse
+shoes
